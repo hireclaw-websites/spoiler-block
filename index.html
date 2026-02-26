@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpoilerBlock - Hide Spoilers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎭 SpoilerBlock</h1>
+            <p>Hide spoilers with a click-to-reveal black bar</p>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <label for="spoiler-input">Enter your spoiler text:</label>
+                <textarea 
+                    id="spoiler-input" 
+                    placeholder="Type your spoiler here... (e.g., The butler did it!)"
+                    rows="4"
+                ></textarea>
+                <button id="generate-btn" class="btn-primary">Generate Spoiler Block</button>
+            </section>
+
+            <section class="output-section" id="output-section" style="display: none;">
+                <h2>Your Spoiler</h2>
+                <p class="hint">Click the black bar to reveal</p>
+                <div id="spoiler-output" class="spoiler-block">
+                    <span class="spoiler-text"></span>
+                </div>
+                <button id="copy-btn" class="btn-secondary">Copy to Clipboard</button>
+                <button id="reset-btn" class="btn-secondary">Create New</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Click anywhere on the black bar to reveal the hidden text</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
